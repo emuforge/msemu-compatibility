@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "msemu",
+  "system": "sms",
+  "system_name": "Master System / Game Gear",
+  "about": "A Master System and Game Gear emulator in Rust, written from scratch. It needs no BIOS.",
+  "source": "emuforge/msemu",
+  "docs": "/msemu/",
+  "media": "/msemu-compatibility/"
+}
